@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books</title>
+    <meta name="author" content="habiba">
+    <meta name="description" content="10n house company">
+    <meta name="keywords" content="Home , writer , books , characters , account">
+    <link rel="shortcut icon" href="images/favIcon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/plugins/all.min.css">
+    <link rel="stylesheet" href="css/plugins/bootstrap.min.css">
+    <link rel="stylesheet" href="css/plugins/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="icons d-lg-none">
+        <ul class="navbar-nav ms-lg-auto mx-auto mb-lg-2 mb-lg-0">
+            <li class="nav-item d-flex me-lg-5 me-4">
+                <a aria-current="page" href="Home.html" class="active"><i
+                        class="fa-solid fa-house d-lg-none d-block me-3"></i></a>
+            </li>
+            <li class="nav-item d-flex me-lg-5 me-4">
+                <a href="Books.html" class=""><i class="fa-solid fa-book d-lg-none d-block  me-3"></i></a>
+            </li>
+            <li class="nav-item d-flex me-lg-5 me-4">
+                <a href="Characters.html" class=""><i class="fa-solid fa-masks-theater d-lg-none d-block me-3"></i></a>
+            </li>
+            <li class="nav-item d-flex me-lg-5 me-4">
+                <a href=" Writer.html" class=""><i class="fa-solid fa-feather-pointed d-lg-none d-block me-3""></i></a>
+            </li>
+            <li class=" nav-item d-flex">
+                        <a href=" Account.html" class=""><i class="fa-solid fa-user d-lg-none d-block me-3"></i></a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <audio
+        src="music/Cardigan_x_I_Wanna_Be_Yours__Original_TIkTok_MASHUP__-_Taylor_Swift___Artic_Monkeys___by_AID(256k)_mixed.mp3"></audio>
+
+    <nav class="navbar text-light text-center navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand me-5"><img src="images/favIcon.png" alt="" class="img-fluid"></a>
+            <button class="music ms-4"><i class="fa-solid fa-music"></i></button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item d-flex me-5">
+                        <a class="nav-link fw-3 active" aria-current="page" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item d-flex me-5">
+                        <a class="nav-link fw-3" href="Books.html">Books</a>
+                    </li>
+                    <li class="nav-item d-flex me-5">
+                        <a class="nav-link fw-3" href="Characters.html">Characters</a>
+                    </li>
+                    <li class="nav-item d-flex me-5">
+                        <a class=" nav-link fw-3" href="Writer.html">Writer</a>
+                    </li>
+                    <li class="nav-item d-flex">
+                        <a class=" nav-link fw-3" href="Account.html">Account</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="Books">
+        <div class="books-section">
+            <h1 class="mb-5">My Stories & Books</h1>
+            <div class="row gy-4 mt-5">
+                <div class="part col-md-3 me-3 m-auto">
+                    <div class="book-card">
+                        <div class="img"></div>
+                        <div class="book-info">
+                            <h3>Torn by Bloodlines</h3>
+                            <p>“When blood becomes a curse.”</p>
+                            <button class="read-btn me-3">Explore</button>
+                            <button class="read-btn" onclick="openPopup('Bloodlines')">Read</button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="part col-md-3 me-3 m-auto">
+                    <div class="book-card">
+                        <div class="img"></div>
+                        <div class="book-info">
+                            <h3>To Kiara/Leora</h3>
+                            <p>“To the line between love and destruction.”</p>
+                            <button class="read-btn me-3">Explore</button>
+                            <button class="read-btn" onclick="openPopup('kiara')">Read</button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="part col-md-3 m-auto">
+                    <div class="book-card">
+                        <div class="img"></div>
+                        <div class="book-info">
+                            <h3>Torn by Revenge</h3>
+                            <p>“Vengeance doesn’t heal—it consumes.”</p>
+                            <button class="read-btn me-3">Explore</button>
+                            <button class="read-btn" onclick="openPopup('revenge')">Read</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Explore">
+
+    </section>
+
+    <div class="popup" data-popup-name="Bloodlines" onclick="closePopup('Bloodlines')">
+        <div class="box rounded-3">
+            <div class="item1 mb-4">
+                <div class="img mb-4"></div>
+                <p>“When blood becomes a curse.”</p>
+                <button class="status ongoing mt-3">Ongoing</button>
+            </div>
+            <div class="item2">
+                <div class="parts p-4 d-flex align-items-center">
+                    <i class="fa-solid fa-list-ul me-3"></i>
+                    <h5 class="m-0 p-0">27 Parts</h5>
+                    <div class="seeAllBtn ms-auto my-0">See all</div>
+                </div>
+                <ol>
+                    <p>Wrong Choice</p>
+                    <hr>
+                    <li>
+                        <p>Return</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>By the window</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>The beginning</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Source of hatred</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>shared house</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>northern lights</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>The Dark Side</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Edge of the Abyss</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Memories and Revenge</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Shadow of confrontation</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Obsession</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Bullet and Wound</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Loss and regret</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Echo of Deception</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Dust of truth</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Fragile Reconciliation</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Conflict</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Choice</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Rebellion</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Point of Collision</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Barely Here</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Maybe it is</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Quiet Flames</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Rebound</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Contradiction</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Twisted Fates</p>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="popup" data-popup-name="kiara" onclick="closePopup('kiara')">
+        <div class="box rounded-3">
+            <div class="item1 mb-4">
+                <div class="img mb-4"></div>
+                <p>“To the line between love and destruction.”</p>
+                <button class="status completed mt-3">Completed</button>
+            </div>
+            <div class="item2">
+                <div class="parts p-4 d-flex align-items-center">
+                    <i class="fa-solid fa-list-ul me-3"></i>
+                    <h5 class="m-0 p-0">4 Parts</h5>
+                </div>
+                <ol>
+                    <li>
+                        <p>Poetry</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Photos</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Conversations</p>
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Changes</p>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup" data-popup-name="revenge" onclick="closePopup('revenge')">
+        <div class="box rounded-3">
+            <div class="item1 mb-4">
+                <div class="img mb-4"></div>
+                <p>“Vengeance doesn’t heal—it consumes.”</p>
+                <div class="item2">
+                    <div class="parts p-4 d-flex align-items-center">
+                        <i class="fa-solid fa-list-ul me-3"></i>
+                        <h5 class="m-0 p-0">no parts</h5>
+                    </div>
+                    <hr>
+                    <p class="text-start fs-6 fw-4">Coming Soon</p>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/plugins/bootstrap.min.js"></script>
+        <script src="js/plugins/jQuery.js"></script>
+        <script src="js/plugins/functions.js"></script>
+        <script src="js/plugins/index.js"></script>
+</body>
+
+</html>

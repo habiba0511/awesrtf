@@ -1,0 +1,452 @@
+@use "../abstracts" as *;
+
+#Home {
+    margin-top: 71px;
+    @include respond(1050) {
+        margin-top: 55px;
+    }
+    overflow: hidden;
+    position: relative;
+    #Messages {
+        @include flex;
+        @include respond(350) {
+            align-items: start;
+        }
+        @include respond(1050) {
+            align-items: center;
+        }
+        position: relative;
+        height: 100vh;
+        color: white;
+        .clock {
+            @include respond(350) {
+                margin-top: 180px;
+            }
+            @include respond(1050) {
+                margin-bottom: 80px;
+                margin-top: initial;
+            }
+            p {
+                font-family: "lora";
+                @include respond(350) {
+                    font-size: 13px;
+                }
+                @include respond(850) {
+                    font-size: 15px;
+                }
+            }
+            &.hide {
+                opacity: 0;
+                transition-duration: 1s;
+            }
+            &.show {
+                transition-delay: 0.5s;
+                opacity: 1;
+                transition-duration: 1s;
+            }
+            @include flex;
+            flex-direction: column;
+            width: 200px;
+            height: 100px;
+            .time {
+                transition-duration: 1s;
+                font-size: 22px;
+                font-family: Arial, sans-serif;
+                filter: drop-shadow(2px 2px 15px #fff);
+                @include respond(350) {
+                    font-size: 18px;
+                }
+                @include respond(850) {
+                    font-size: 22px;
+                }
+            }
+        }
+
+        .message {
+            .img {
+                img {
+                    @include position($r: 57%, $b: 0%);
+                    width: 13%;
+                }
+            }
+            &:nth-of-type(2) {
+                img {
+                    @include respond(350) {
+                        display: none;
+                    }
+                    @include respond(650) {
+                        @include position($l: 21%, $b: 21%);
+                        width: 17%;
+                        display: block;
+                    }
+                    @include respond(850) {
+                        @include position($l: 21%, $b: 21%);
+                        width: 13%;
+                    }
+                    @include respond(1050) {
+                        @include position($l: 28%, $b: 8%);
+                        width: 12%;
+                    }
+                }
+            }
+
+            &:nth-of-type(3) {
+                img {
+                    @include position($l: 45%, $t: -8%);
+                    width: 10%;
+                    @include respond(350) {
+                        @include position($l: 40%, $t: -3%);
+                        width: 20%;
+                    }
+                    @include respond(450) {
+                        width: 17%;
+                    }
+                    @include respond(650) {
+                        @include position($l: 40%, $t: -5%);
+                        width: 14%;
+                    }
+                    @include respond(850) {
+                        @include position($l: 43%, $t: -5%);
+                        width: 10%;
+                    }
+                    @include respond(1050) {
+                        @include position($l: 45%, $t: -3%);
+                        width: 9%;
+                    }
+                }
+            }
+
+            &:nth-of-type(4) {
+                img {
+                    width: 16%;
+                    @include position($l: 4%, $b: 14%);
+                    @include respond(350) {
+                        @include position($l: 2%, $b: 36%);
+                        width: 29%;
+                    }
+                    @include respond(450) {
+                        width: 22%;
+                    }
+                    @include respond(650) {
+                        width: 16%;
+                    }
+                    @include respond(850) {
+                        @include position($l: 6%, $b: 41%);
+                        width: 12%;
+                    }
+                    @include respond(1050) {
+                        @include position($l: 10%, $b: 30%);
+                        width: 11%;
+                    }
+                }
+            }
+
+            &:nth-of-type(5) {
+                img {
+                    width: 12%;
+                    @include position($l: 10%, $t: 10%);
+                    @include respond(350) {
+                        @include position($l: 1%, $t: 12%);
+                        width: 27%;
+                    }
+                    @include respond(450) {
+                        width: 22%;
+                    }
+                    @include respond(650) {
+                        width: 18%;
+                    }
+                    @include respond(850) {
+                        @include position($l: 10%, $t: 10%);
+                        width: 14%;
+                    }
+                    @include respond(1050) {
+                        @include position($l: 10%, $t: 8%);
+                        width: 13%;
+                    }
+                }
+            }
+
+            &:nth-of-type(6) {
+                img {
+                    width: 10%;
+                    @include position($r: 6%, $b: 25%);
+                    @include respond(350) {
+                        @include position($r: 4%, $b: 40%);
+                        width: 19%;
+                    }
+                    @include respond(450) {
+                        width: 15%;
+                    }
+                    @include respond(650) {
+                        width: 12%;
+                    }
+                    @include respond(850) {
+                        @include position($r: 7%, $b: 45%);
+                        width: 9%;
+                    }
+                    @include respond(1050) {
+                        @include position($r: 10%, $b: 40%);
+                        width: 8%;
+                    }
+                }
+            }
+
+            &:nth-of-type(7) {
+                img {
+                    width: 12%;
+                    @include position($r: 6%, $t: 8%);
+                    @include respond(350) {
+                        @include position($r: 3%, $t: 14%);
+                        width: 21%;
+                    }
+                    @include respond(450) {
+                        width: 16%;
+                    }
+                    @include respond(650) {
+                        width: 13%;
+                    }
+                    @include respond(850) {
+                        @include position($r: 8%, $t: 9%);
+                        width: 10%;
+                    }
+                    @include respond(1050) {
+                        @include position($r: 11%, $t: 8%);
+                        width: 9%;
+                    }
+                }
+            }
+            &:nth-of-type(8) {
+                img {
+                    width: 14%;
+                    @include position($r: 25%, $b: 6%);
+                    @include respond(350) {
+                        @include position($r: 36%, $b: 23%);
+                        width: 29%;
+                    }
+                    @include respond(450) {
+                        @include position($r: 38%, $b: 23%);
+                        width: 23%;
+                    }
+                    @include respond(650) {
+                        @include position($r: 30%, $b: 23%);
+                        width: 15%;
+                    }
+                    @include respond(1050) {
+                        @include position($r: 25%, $b: 11%);
+                        width: 14%;
+                    }
+                }
+            }
+            p {
+                transition-delay: 0.5s;
+                position: absolute;
+                left: 50%;
+                top: 47%;
+                transform: translate(-50%, -50%);
+                z-index: 0;
+                opacity: 0;
+                transition-duration: 1s;
+                font-family: "lora";
+                @include respond(350) {
+                    font-size: 13px;
+                    left: 53%;
+                    top: 36%;
+                }
+                @include respond(1050) {
+                    left: 50%;
+                    top: 45%;
+                    transform: translate(-50%, -50%);
+                }
+            }
+
+            .img {
+                img {
+                    filter: drop-shadow(2px 2px 10px #fff);
+                }
+                &:hover + p {
+                    opacity: 1;
+                    z-index: 10;
+                }
+            }
+        }
+    }
+
+    #Instructions {
+        padding-top: 80px;
+        height: 100vh;
+        @include respond(350) {
+            padding-top: 0px;
+            height: 90vh;
+        }
+        @include respond(650) {
+            padding-top: 0px;
+            height: 100vh;
+        }
+        @include flex;
+        flex-direction: column;
+
+        .ourPlace {
+            @include flex;
+            border: 3px solid white;
+            width: 50%;
+            height: 400px;
+            @include respond(350) {
+                width: 90%;
+                height: 200px;
+                p {
+                    font-size: 11px;
+                }
+            }
+            @include respond(450) {
+                width: 90%;
+                height: 260px;
+                p {
+                    font-size: 13px;
+                }
+            }
+            @include respond(650) {
+                width: 85%;
+                height: 340px;
+                p {
+                    font-size: 14px;
+                }
+            }
+            @include respond(850) {
+                width: 70%;
+                height: 350px;
+                p {
+                    font-size: 15px;
+                }
+            }
+            @include respond(850) {
+                width: 60%;
+                height: 370px;
+            }
+            animation: background-img 18s linear infinite forwards;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            &:hover {
+                box-shadow:
+                    rgba(255, 255, 255, 0.6) 0px 0px 0px 3px,
+                    rgba(245, 245, 245, 0.5) 0px 0px 0px 6px,
+                    rgba(230, 230, 230, 0.4) 0px 0px 0px 9px,
+                    rgba(210, 210, 210, 0.3) 0px 0px 0px 12px,
+                    rgba(190, 190, 190, 0.2) 0px 0px 0px 15px;
+            }
+        }
+        .btn {
+            border: none;
+            button {
+                background-color: #2e0000;
+                border: none;
+                transition-duration: 0.5s;
+                color: white;
+                letter-spacing: 1px;
+                &:hover {
+                    background-color: #fff;
+                    color: #2e0000;
+                    cursor: pointer;
+                }
+            }
+        }
+
+        .layout {
+            opacity: 0;
+            z-index: 0;
+            background-color: #000;
+            display: none;
+            position: relative;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            .back {
+                width: 150px;
+                height: 200px;
+                z-index: 10;
+                position: absolute;
+                bottom: 10%;
+                left: 45%;
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+            video {
+                height: 100%;
+                width: 100%;
+            }
+
+            &.show {
+                display: block;
+                opacity: 1;
+                z-index: 10;
+            }
+
+            .row {
+                position: absolute;
+                top: 10%;
+                left: 0;
+                .part {
+                    ol li {
+                        font-size: 10px;
+                    }
+                    opacity: 0;
+                    transition-duration: 1s;
+                    &.show {
+                        transition-delay: 1s;
+                        opacity: 1;
+                    }
+                    &:nth-of-type(1) {
+                        transition-delay: 0.2s;
+                    }
+                    &:nth-of-type(2) {
+                        transition-delay: 0.4s;
+                    }
+                    &:nth-of-type(3) {
+                        transition-delay: 0.6s;
+                    }
+                    &:nth-of-type(4) {
+                        transition-delay: 0.8s;
+                    }
+                    .instructions {
+                        background-color: wheat;
+                        transition-duration: 1s;
+                        @include respond(350) {
+                            max-height: 155px;
+                            min-width: 130;
+                            padding: 6px !important;
+                        }
+                        h3 {
+                            @include respond(350) {
+                                font-size: 10px;
+                            }
+                        }
+                        ol {
+                            padding-left: 32px;
+                            @include respond(350) {
+                                padding-left: 10px !important;
+                                li {
+                                    font-size: 7px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+//             &::after{
+//                     bottom: 9%;
+// left: 37%;
+// display: block;
+// position: relative;
+// top: 0;
+// left: 0;
+// opacity: 1;
+// border-right: 60px solid transparent;
+// border-left: 60px solid transparent;
+// border-bottom: 250px solid rgba(255, 255, 255, 0.5);
+// transform: rotate(216deg);
+//             }
